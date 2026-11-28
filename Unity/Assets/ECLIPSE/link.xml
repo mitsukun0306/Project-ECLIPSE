@@ -1,0 +1,8 @@
+<!-- Keep APIs used via the network stack from being stripped in IL2CPP builds (Android/iOS). -->
+<linker>
+  <assembly fullname="System">
+    <namespace fullname="System.Net.WebSockets" preserve="all" />
+  </assembly>
+  <assembly fullname="System.Net.WebSockets.Client" preserve="all" ignoreIfMissing="1" />
+  <assembly fullname="System.Net.WebSockets" preserve="all" ignoreIfMissing="1" />
+</linker>
