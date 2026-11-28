@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core-and-server:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Simulation tests (shared core)
+        run: dotnet test Tests/Eclipse.Tests.csproj --nologo
+      - name: Build dedicated server
+        run: dotnet build Server/Eclipse.Server.csproj --nologo -c Release
+      - name: Compile-check Unity client scripts (reference assemblies, no editor)
+        run: dotnet build tools/UnityCompileCheck/UnityCompileCheck.csproj --nologo
