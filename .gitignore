@@ -1,0 +1,32 @@
+# Unity
+Unity/[Ll]ibrary/
+Unity/[Tt]emp/
+Unity/[Oo]bj/
+Unity/[Bb]uild/
+Unity/[Bb]uilds/
+Unity/[Ll]ogs/
+Unity/[Uu]ser[Ss]ettings/
+Unity/MemoryCaptures/
+Unity/*.csproj
+Unity/*.sln
+Unity/*.slnx
+Unity/.vs/
+Unity/.vscode/
+Unity/.idea/
+Unity/*.pidb.meta
+Unity/*.pdb.meta
+Unity/*.mdb.meta
+Unity/sysinfo.txt
+Unity/crashlytics-build.properties
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
